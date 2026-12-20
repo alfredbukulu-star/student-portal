@@ -1,0 +1,6 @@
+{
+  "name": "St. Francis",
+  "description": "Student management portal for St. Francis Secondary School featuring role-based dashboards, student records with CSV import and PDF/Excel export, attendance tracking, and grade reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
